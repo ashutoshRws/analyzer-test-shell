@@ -1,0 +1,3 @@
+app:
+  name: analyzer-test-shell
+  environment: test
